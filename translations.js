@@ -1,12 +1,51 @@
 /**
  * Neighborhood Helper — translations.js
  * Phrase-based translation for resource card taglines, addresses, and hours.
- * Covers ~90% of patterns. Falls back to English for the rest.
+ * Falls back to English for the rest.
  * Community validation of SO and HMN translations is welcomed.
  */
 
 var PHRASES = {
   es: [
+    ["Call 1-866-223-1111 or text 612-399-9995. Statewide 24/7 crisis line (Day One). Advocate appointments: 952-884-0330.","Llame al 1-866-223-1111 o envíe un texto al 612-399-9995. Línea de crisis estatal 24/7 (Day One). Citas con defensores: 952-884-0330."],
+    ["Call Tenant Resource Connections to apply, or see the city page for a list of partner orgs.","Llame a Tenant Resource Connections para solicitar, o vea la lista de organizaciones en la página de la ciudad."],
+    ["Kiosks available during 360 Communities hours.","Quioscos disponibles durante el horario de 360 Communities."],
+    ["Call for office appointments.","Llame para citas en la oficina."],
+    ["Mon-Thu 10am and 12noon for services. Meals served daily.","Servicios: lunes a jueves a las 10am y al mediodía. Comidas todos los días."],
+    ["Call or text from anywhere in the Twin Cities","Llame o envíe un mensaje desde cualquier lugar de Twin Cities"],
+    ["Walk-in, no appointment.","Sin cita previa."],
+    ["Call during business hours. For after-hours emergencies call Day One at 1-866-223-1111.","Llame en horario laboral. Para emergencias fuera de horario, llame a Day One al 1-866-223-1111."],
+    ['Monday','Lunes'],
+    ['Tuesday','Martes'],
+    ['Wednesday','Miércoles'],
+    ['Thursday','Jueves'],
+    ['Friday','Viernes'],
+    ['noon','mediodía'],
+    ['Opens 9am on the 1st, closes 4:30pm on the 2nd of each month. Check the city page for holiday dates.','Abre a las 9am el día 1 y cierra a las 4:30pm el día 2 de cada mes. Consulte la página de la ciudad para los días feriados.'],
+    ['People in detention','Personas detenidas'],
+    ['Also by phone or computer','También por teléfono o computadora'],
+    ['Afternoon and evening clinics - see website for days','Clínicas por la tarde y noche. Vea los días en el sitio web'],
+    ['Other times','A otras horas'],
+    ['call 2-1-1','llame al 2-1-1'],
+    ['by appointment','con cita previa'],
+    ['first 20 walk-ins','primeras 20 personas sin cita'],
+    ['new walk-ins','personas nuevas sin cita'],
+    ['from','desde las'],
+    ['Lunch in summer only','Almuerzo solo en verano'],
+    ['closed Wed afternoon','cerrado miércoles por la tarde'],
+    ['Appointments','Citas'],
+    ['Phone','Teléfono'],
+    ['Winter hours','Horario de invierno'],
+    ['every day','todos los días'],
+    ['Closed','Cerrado'],
+    ['closed','cerrado'],
+    ['Main office','Oficina principal'],
+    ['and','y'],
+    ['Multiple Twin Cities locations - call for nearest site','Varias ubicaciones en Twin Cities. Llame para la más cercana'],
+    ['Call the Hennepin Shelter Hotline first','Llame primero a la línea de refugio de Hennepin'],
+    ['Placement is through street outreach teams, not direct referral','La ubicación es por medio de equipos de alcance en la calle, no por referencia directa'],
+    ['Call, or see the city website','Llame o vea el sitio web de la ciudad'],
+    ['Call 9am-noon for same-day pickup, noon-3:30pm','Llame de 9am a mediodía para recoger el mismo día, de mediodía a 3:30pm'],
     // Hours - days
     ['Monday through Friday, business hours',        'Lunes a viernes, horario laboral'],
     ['Monday through Friday',                        'Lunes a viernes'],
@@ -239,6 +278,45 @@ var PHRASES = {
     ['Monday through Friday',                        'Lunes a viernes'],
   ],
   so: [
+    ["Call 1-866-223-1111 or text 612-399-9995. Statewide 24/7 crisis line (Day One). Advocate appointments: 952-884-0330.","Wac 1-866-223-1111 ama fariin u dir 612-399-9995. Khadka dhibaatada degdegga ah ee gobolka 24/7 (Day One). Ballamaha: 952-884-0330."],
+    ["Call Tenant Resource Connections to apply, or see the city page for a list of partner orgs.","Wac Tenant Resource Connections si aad u codsato, ama ka eeg liiska ururrada bogga magaalada."],
+    ["Kiosks available during 360 Communities hours.","Kiosyada waxaa la heli karaa saacadaha 360 Communities."],
+    ["Call for office appointments.","Wac si aad ballan xafiiska u qabsato."],
+    ["Mon-Thu 10am and 12noon for services. Meals served daily.","Adeegyada: Isniin ilaa Khamiis 10am iyo duhur. Cunto maalin kasta."],
+    ["Call or text from anywhere in the Twin Cities","Ka wac ama fariin ka dir meel kasta oo Twin Cities ah"],
+    ["Walk-in, no appointment.","Ballan looma baahna."],
+    ["Call during business hours. For after-hours emergencies call Day One at 1-866-223-1111.","Wac saacadaha shaqada. Xaaladaha degdegga ah ee saacadaha kale, wac Day One 1-866-223-1111."],
+    ['Monday','Isniin'],
+    ['Tuesday','Talaado'],
+    ['Wednesday','Arbaco'],
+    ['Thursday','Khamiis'],
+    ['Friday','Jimce'],
+    ['noon','duhur'],
+    ['Opens 9am on the 1st, closes 4:30pm on the 2nd of each month. Check the city page for holiday dates.','Waxay furmaan 9am maalinta 1aad, waxayna xirmaan 4:30pm maalinta 2aad ee bil kasta. Ka eeg bogga magaalada maalmaha fasaxa.'],
+    ['People in detention','Dadka xiran'],
+    ['Also by phone or computer','Sidoo kale taleefan ama kombiyuutar'],
+    ['Afternoon and evening clinics - see website for days','Rugo galab iyo fiid ah. Maalmaha ka eeg websaydka'],
+    ['Other times','Wakhtiyada kale'],
+    ['call 2-1-1','wac 2-1-1'],
+    ['by appointment','ballan'],
+    ['first 20 walk-ins','20ka qof ee ugu horreeya ee ballan la\'aan yimaada'],
+    ['new walk-ins','dadka cusub ee ballan la\'aan'],
+    ['from','laga bilaabo'],
+    ['Lunch in summer only','Qado xagaaga oo keliya'],
+    ['closed Wed afternoon','xiran galabta Arbacada'],
+    ['Appointments','Ballamo'],
+    ['Phone','Taleefan'],
+    ['Winter hours','Saacadaha jiilaalka'],
+    ['every day','maalin kasta'],
+    ['Closed','Xiran'],
+    ['closed','xiran'],
+    ['Main office','Xafiiska weyn'],
+    ['and','iyo'],
+    ['Multiple Twin Cities locations - call for nearest site','Goobo badan oo Twin Cities ah. Wac si aad u hesho tan kuugu dhow'],
+    ['Call the Hennepin Shelter Hotline first','Marka hore wac khadka hoyga Hennepin'],
+    ['Placement is through street outreach teams, not direct referral','Meelaynta waxaa sameeya kooxaha wacyigelinta waddooyinka, toos looma gudbiyo'],
+    ['Call, or see the city website','Wac ama ka eeg websaydka magaalada'],
+    ['Call 9am-noon for same-day pickup, noon-3:30pm','Wac 9am ilaa duhur si aad isla maalinta u qaadato, duhur ilaa 3:30pm'],
     // Hours - days
     ['Monday through Friday, business hours',        'Isniin ilaa Jimce, saacadaha shaqada'],
     ['Monday through Friday',                        'Isniin ilaa Jimce'],
@@ -426,6 +504,45 @@ var PHRASES = {
     ['Monday through Friday',                        'Isniin ilaa Jimce'],
   ],
   hmn: [
+    ["Call 1-866-223-1111 or text 612-399-9995. Statewide 24/7 crisis line (Day One). Advocate appointments: 952-884-0330.","Hu 1-866-223-1111 lossis xa ntawv rau 612-399-9995. Xov tooj xwm ceev thoob xeev 24/7 (Day One). Teem caij: 952-884-0330."],
+    ["Call Tenant Resource Connections to apply, or see the city page for a list of partner orgs.","Hu Tenant Resource Connections thov kev pab, lossis saib cov koom haum hauv lub nroog nplooj ntawv."],
+    ["Kiosks available during 360 Communities hours.","Siv tau cov kiosk thaum 360 Communities qhib."],
+    ["Call for office appointments.","Hu teem caij tuaj tom chaw ua hauj lwm."],
+    ["Mon-Thu 10am and 12noon for services. Meals served daily.","Kev pab: Mon-Thu 10am thiab tav su. Muaj zaub mov txhua hnub."],
+    ["Call or text from anywhere in the Twin Cities","Hu lossis xa ntawv ntawm txhua qhov chaw hauv Twin Cities"],
+    ["Walk-in, no appointment.","Tsis tas teem caij."],
+    ["Call during business hours. For after-hours emergencies call Day One at 1-866-223-1111.","Hu rau sij hawm ua hauj lwm. Yog muaj xwm ceev lwm lub sij hawm, hu Day One ntawm 1-866-223-1111."],
+    ['Monday','Monday'],
+    ['Tuesday','Tuesday'],
+    ['Wednesday','Wednesday'],
+    ['Thursday','Thursday'],
+    ['Friday','Friday'],
+    ['noon','tav su'],
+    ['Opens 9am on the 1st, closes 4:30pm on the 2nd of each month. Check the city page for holiday dates.','Qhib 9am hnub tim 1, kaw 4:30pm hnub tim 2 ntawm txhua lub hli. Saib lub nroog nplooj ntawv rau cov hnub so.'],
+    ['People in detention','Cov neeg raug kaw'],
+    ['Also by phone or computer','Siv tau xov tooj lossis computer'],
+    ['Afternoon and evening clinics - see website for days','Qhib tav su thiab yav tsaus ntuj. Saib cov hnub hauv lub vas sab'],
+    ['Other times','Lwm lub sij hawm'],
+    ['call 2-1-1','hu 2-1-1'],
+    ['by appointment','teem caij'],
+    ['first 20 walk-ins','thawj 20 tus neeg tuaj'],
+    ['new walk-ins','cov neeg tuaj tshiab'],
+    ['from','txij'],
+    ['Lunch in summer only','Zaub mov tav su tsuas yog lub caij ntuj sov'],
+    ['closed Wed afternoon','kaw hnub Wednesday yav tav su'],
+    ['Appointments','Teem caij'],
+    ['Phone','Xov tooj'],
+    ['Winter hours','Sij hawm lub caij ntuj no'],
+    ['every day','txhua hnub'],
+    ['Closed','Kaw'],
+    ['closed','kaw'],
+    ['Main office','Lub chaw ua hauj lwm loj'],
+    ['and','thiab'],
+    ['Multiple Twin Cities locations - call for nearest site','Ntau qhov chaw hauv Twin Cities. Hu nug qhov ze tshaj'],
+    ['Call the Hennepin Shelter Hotline first','Hu rau Hennepin Shelter Hotline ua ntej'],
+    ['Placement is through street outreach teams, not direct referral','Nkag tau los ntawm cov pab neeg tawm mus pab tom kev, tsis yog xa ncaj qha'],
+    ['Call, or see the city website','Hu lossis saib lub nroog lub vas sab'],
+    ['Call 9am-noon for same-day pickup, noon-3:30pm','Hu 9am txog tav su kom tuaj nqa tau hnub ntawd, tav su txog 3:30pm'],
     // Hours - days
     ['Monday through Friday, business hours',        'Hnub Monday txog Friday, sij hawm ua hauj lwm'],
     ['Monday through Friday',                        'Hnub Monday txog Friday'],
@@ -547,7 +664,7 @@ var PHRASES = {
     ['by appointment','teem caij'],
     ['Appointments','Teem caij'],
     ['and 2-4pm','thiab 2-4pm'],
-    ['confidential location',                        'qhov chaw nkag siab'],
+    ['confidential location',                        'qhov chaw ceev ntiag tug'],
     ['Serves all of Minnesota',                      'Ua rau Minnesota tag nrho'],
     ['Find your nearest',                            'Nrhiav koj qhov chaw ze tshaj'],
     ['Contact',                                      'Tiv thaiv'],
@@ -612,10 +729,10 @@ var PHRASES = {
     ['No questions asked',                           'Tsis muaj lus nug'],
     ['Sliding scale',                                'Nqi raws li nyiaj tau los'],
     ['sliding scale',                                'nqi raws li nyiaj tau los'],
-    ['Free and confidential',                        'Dawb thiab nkag siab'],
-    ['Free, confidential',                           'Dawb, nkag siab'],
-    ['Confidential',                                 'Nkag siab'],
-    ['confidential',                                 'nkag siab'],
+    ['Free and confidential',                        'Dawb thiab ceev ntiag tug'],
+    ['Free, confidential',                           'Dawb, ceev ntiag tug'],
+    ['Confidential',                                 'Ceev ntiag tug'],
+    ['confidential',                                 'ceev ntiag tug'],
     ['24-hour crisis line',                          'Kav xov tooj xwm txheej ceev 24 teev'],
     ['A real person answers',                        'Muaj neeg tiag teb'],
     ['Someone answers',                              'Muaj neeg teb'],
@@ -640,22 +757,22 @@ var PHRASES = {
 };
 
 /**
- * Translate a text string using phrase substitution.
- * Applies longest matches first to avoid partial replacements.
- * Falls back to English for unmatched phrases.
+ * Translate a text string using phrase substitution, in one pass.
+ * Longest phrases win, and only whole words match, so "Mon" never breaks "Monday".
  */
+var _PX = {};
 function translateText(text, lang) {
   if (!text || lang === 'en' || !PHRASES[lang]) return text;
-  var phrases = PHRASES[lang];
-  var result = text;
-  for (var i = 0; i < phrases.length; i++) {
-    var en = phrases[i][0];
-    var tr = phrases[i][1];
-    if (result.indexOf(en) !== -1) {
-      result = result.split(en).join(tr);
-    }
+  if (!_PX[lang]) {
+    var map = {};
+    PHRASES[lang].forEach(function(p) { map[p[0]] = p[1]; });
+    var keys = Object.keys(map).sort(function(a, b) { return b.length - a.length; });
+    _PX[lang] = { map: map, re: new RegExp('(^|[^A-Za-z])(' + keys.map(function(k) {
+      return k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }).join('|') + ')(?![A-Za-z])', 'g') };
   }
-  return result;
+  var px = _PX[lang];
+  return text.replace(px.re, function(m, pre, k) { return pre + px.map[k]; });
 }
 
 if (typeof window !== 'undefined') {

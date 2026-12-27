@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Neighborhood Helper | Free Community Resources Saint Paul Minneapolis Twin Cities</title>
-<meta name="description" content="Free guide to 191 verified community resources across Saint Paul, Minneapolis, and Twin Cities suburbs. Find food shelves, rent help, health care, legal aid, immigration support, job training, reentry services, and sexual violence support. Available in English, Spanish, Somali, and Hmong. No account. No data collected.">
+<meta name="description" content="Free guide to 186 community resources across Saint Paul, Minneapolis, and Twin Cities suburbs. Find food shelves, rent help, health care, legal aid, immigration support, job training, reentry services, and sexual violence support. Available in English, Spanish, Somali, and Hmong. No account. No data collected.">
 <meta name="keywords" content="free community resources Saint Paul MN, free food shelves Minneapolis, housing help Twin Cities, rent assistance Saint Paul, legal aid Minnesota, immigration help Saint Paul, community resources Ramsey County, food shelf Saint Paul, Hennepin County resources, Dakota County resources, East Side Saint Paul help, Frogtown resources, Rondo community, West Side Saint Paul, North Minneapolis resources, free services Minnesota, recursos gratis Saint Paul, gargaar bilaash ah Saint Paul, kev pab dawb Saint Paul, reentry resources Minnesota, homeless shelter Minneapolis, emergency food Twin Cities, free dental Saint Paul, mental health crisis line Minnesota, 211 Minnesota, free tax preparation Saint Paul">
 <meta name="author" content="North Star Human Rights">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -16,14 +16,14 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://neighborhoodhelper.pages.dev/">
 <meta property="og:title" content="Neighborhood Helper | Free Community Resources Saint Paul Minneapolis">
-<meta property="og:description" content="191 verified free community resources across the Twin Cities. Food, housing, health care, legal aid, immigration support, job training, reentry, and more. Available in English, Spanish, Somali, and Hmong. No account. No data collected.">
+<meta property="og:description" content="186 free community resources across the Twin Cities. Food, housing, health care, legal aid, immigration support, job training, reentry, and more. Available in English, Spanish, Somali, and Hmong. No account. No data collected.">
 <meta property="og:site_name" content="Neighborhood Helper">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_US">
 <meta property="og:locale:alternate" content="so_SO">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Neighborhood Helper | Free Community Resources Saint Paul Minneapolis">
-<meta name="twitter:description" content="191 verified free resources across Saint Paul, Minneapolis, and suburbs. Food, housing, health care, legal aid, immigration, reentry, and more. No account. No data collected.">
+<meta name="twitter:description" content="186 free resources across Saint Paul, Minneapolis, and suburbs. Food, housing, health care, legal aid, immigration, reentry, and more. No account. No data collected.">
 <meta name="geo.region" content="US-MN">
 <meta name="geo.placename" content="Saint Paul, Minnesota">
 <meta name="geo.position" content="44.9537;-93.0900">
@@ -34,7 +34,6 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="NH Helper">
 <meta name="mobile-web-app-capable" content="yes">
@@ -51,7 +50,7 @@
       "name": "Neighborhood Helper",
       "alternateName": ["Twin Cities Community Resources", "Saint Paul Resource Guide", "Minneapolis Community Help"],
       "url": "https://neighborhoodhelper.pages.dev/",
-      "description": "Free guide to 191 verified community resources across Saint Paul, Minneapolis, and Twin Cities suburbs. Find food shelves, rent help, emergency shelter, health care, legal aid, immigration support, job training, reentry services, and sexual violence support. Available in English, Spanish, Somali, and Hmong. No account required. No data collected ever.",
+      "description": "Free guide to 186 community resources across Saint Paul, Minneapolis, and Twin Cities suburbs. Find food shelves, rent help, emergency shelter, health care, legal aid, immigration support, job training, reentry services, and sexual violence support. Available in English, Spanish, Somali, and Hmong. No account required. No data collected ever.",
       "applicationCategory": "SocialApplication",
       "operatingSystem": "Any",
       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
@@ -111,7 +110,7 @@
         {
           "@type": "Question",
           "name": "Is Neighborhood Helper available in Spanish, Somali, or Hmong?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Neighborhood Helper is fully available in English, Spanish (Español), Somali (Soomaali), and Hmong (Lus Hmoob). All 191 resources are translated in all four languages."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Neighborhood Helper is fully available in English, Spanish (Español), Somali (Soomaali), and Hmong (Lus Hmoob). All 186 resources are translated in all four languages."}
         }
       ]
     },
@@ -148,13 +147,13 @@
   <div class="hdr-in">
     <div class="logo" aria-label="Neighborhood Helper">
       Neighborhood Helper
-      <span aria-hidden="true" data-i18n="tag">Free &middot; Private &middot; Saint Paul</span>
+      <span aria-hidden="true" data-i18n="tag">Free &middot; Private &middot; Twin Cities</span>
     </div>
-    <nav class="langs" aria-label="Language selection">
-      <button class="lb on" data-lang="en" onclick="setLang('en')" aria-pressed="true" aria-label="English, selected">EN</button>
-      <button class="lb" data-lang="es" onclick="setLang('es')" aria-label="Español">ES</button>
-      <button class="lb" data-lang="so" onclick="setLang('so')" aria-label="Soomaali">SO</button>
-      <button class="lb" data-lang="hmn" onclick="setLang('hmn')" aria-label="Hmoob">HMN</button>
+    <nav class="langs" id="langs" aria-label="Language" hidden>
+      <button class="lb on" data-lang="en" type="button" lang="en" onclick="setLang('en')" aria-pressed="true" aria-label="English">EN</button>
+      <button class="lb" data-lang="es" type="button" lang="es" onclick="setLang('es')" aria-label="Español">ES</button>
+      <button class="lb" data-lang="so" type="button" lang="so" onclick="setLang('so')" aria-label="Soomaali">SO</button>
+      <button class="lb" data-lang="hmn" type="button" lang="hmn" onclick="setLang('hmn')" aria-label="Hmoob">HMN</button>
       <button class="lb soon" disabled aria-label="Karen - coming soon">KR</button>
       <button class="lb soon" disabled aria-label="Lao - coming soon">LO</button>
     </nav>
@@ -163,8 +162,26 @@
 
 <main id="main" role="main">
 
+  <!-- SCREEN 0: PICK LANGUAGE (always first) -->
+  <section class="scr on" id="scr-lang" aria-labelledby="h-lang">
+    <div class="box">
+      <h1 id="h-lang" class="lang-h" tabindex="-1">
+        <span lang="en">Choose your language</span>
+        <span lang="es">Elija su idioma</span>
+        <span lang="so">Dooro luqaddaada</span>
+        <span lang="hmn">Xaiv koj hom lus</span>
+      </h1>
+    </div>
+    <div class="lang-list">
+      <button type="button" class="nb lang-btn" lang="en" data-pick="en">English</button>
+      <button type="button" class="nb lang-btn" lang="es" data-pick="es">Español</button>
+      <button type="button" class="nb lang-btn" lang="so" data-pick="so">Soomaali</button>
+      <button type="button" class="nb lang-btn" lang="hmn" data-pick="hmn">Hmoob</button>
+    </div>
+  </section>
+
   <!-- SCREEN 1: PICK NEIGHBORHOOD -->
-  <section class="scr on" id="scr-map" aria-labelledby="h-map">
+  <section class="scr" id="scr-map" aria-labelledby="h-map" aria-hidden="true">
     <div class="box">
       <h1 id="h-map" data-i18n="h1">Where do you live?</h1>
       <p data-i18n="h1p">Tap your neighborhood. We will show you real help near you.</p>
@@ -179,7 +196,7 @@
 
   <!-- SCREEN 2: WHAT DO YOU NEED -->
   <section class="scr" id="scr-tiles" aria-labelledby="h-tiles" aria-hidden="true">
-    <button class="back" id="btn-back-tiles" type="button" aria-label="Go back to neighborhood selection">
+    <button class="back" id="btn-back-tiles" type="button">
       <span aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span>
     </button>
     <div class="box">
@@ -191,7 +208,7 @@
 
   <!-- SCREEN 3: BRANCH QUESTION -->
   <section class="scr" id="scr-branch" aria-labelledby="h-branch" aria-hidden="true">
-    <button class="back" id="btn-back-branch" type="button" aria-label="Go back to categories">
+    <button class="back" id="btn-back-branch" type="button">
       <span aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span>
     </button>
     <div class="bcard" role="group" aria-labelledby="h-branch">
@@ -202,7 +219,7 @@
 
   <!-- SCREEN 4: RESULTS -->
   <section class="scr" id="scr-results" aria-labelledby="h-results" aria-hidden="true">
-    <button class="back" id="btn-back-results" type="button" aria-label="Go back">
+    <button class="back" id="btn-back-results" type="button">
       <span aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span>
     </button>
     <div class="rhd">
@@ -225,14 +242,14 @@
     <a href="https://northstarhr.pages.dev" rel="noopener noreferrer">North Star Human Rights</a><br>
     <span data-i18n="footerMain">Free forever. No data collected. Educational only. Not legal advice.</span><br>
     <span data-i18n="footerWrong">Something wrong or out of date?</span>
-    <a href="/cdn-cgi/l/email-protection#620c0d10160a111603100a170f030c100b050a16112212100d160d0c0f030b0e4c010d0f5d111700080701165f2c070b050a000d100a0d0d06422a070e120710424f423007110d1710010742371206031607"><span data-i18n="footerLink">Let us know</span></a>
+    <a href="mailto:northstarhumanrights@protonmail.com?subject=Neighborhood%20Helper"><span data-i18n="footerLink">Let us know</span></a>
   </p>
 </footer>
 
 <!-- Static content for search engines. Not displayed to users. -->
 <section aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;">
   <h2>Free Community Resources in Saint Paul, Minneapolis, and Twin Cities Suburbs</h2>
-  <p>Neighborhood Helper is a free, private tool connecting Twin Cities residents with 191 verified community resources across Saint Paul, Minneapolis, Bloomington, Richfield, Edina, St. Louis Park, Hopkins, Brooklyn Park, Brooklyn Center, Crystal, New Hope, Robbinsdale, Plymouth, Minnetonka, Burnsville, Apple Valley, Eagan, Lakeville, Rosemount, and surrounding areas.</p>
+  <p>Neighborhood Helper is a free, private tool connecting Twin Cities residents with 186 community resources across Saint Paul, Minneapolis, Bloomington, Richfield, Edina, St. Louis Park, Hopkins, Brooklyn Park, Brooklyn Center, Crystal, New Hope, Robbinsdale, Plymouth, Minnetonka, Burnsville, Apple Valley, Eagan, Lakeville, Rosemount, and surrounding areas.</p>
   <p>Available in English, Spanish (Español), Somali (Soomaali), and Hmong (Lus Hmoob). No account required. No data collected. Free forever.</p>
 
   <h3>Free Food Resources - Saint Paul and Minneapolis</h3>
@@ -240,15 +257,15 @@
   <p>Food resources include client-choice food shelves (you shop like a grocery store), hot meal programs open daily, WIC food benefits for pregnant women and children under 5, SNAP food stamp application help, home delivery for seniors and people with disabilities, culturally specific foods including halal, kosher, and East African foods, and school-based food programs.</p>
 
   <h3>Free Housing Help and Emergency Shelter</h3>
-  <p>Emergency shelter referrals, eviction prevention, rental assistance, and housing navigation across Ramsey County, Hennepin County, and Dakota County. Resources include Adult Shelter Connect (Hennepin County emergency shelter intake), People Serving People (largest family homeless shelter in Minneapolis), Catholic Charities Dorothy Day Center, Simpson Housing, Harbor Light, Higher Ground, and Avivo Village. Emergency rental assistance programs available through Saint Paul, Minneapolis, and county governments.</p>
-  <p>HOME Line provides free legal help for renters across all of Minnesota including help with evictions, repairs, and landlord disputes. Call 611-728-5767.</p>
+  <p>Emergency shelter referrals, eviction prevention, rental assistance, and housing navigation across Ramsey County, Hennepin County, and Dakota County. Resources include the Hennepin Shelter Hotline (Hennepin County emergency shelter intake), People Serving People (largest family homeless shelter in Minneapolis), Catholic Charities Dorothy Day Center, Simpson Housing, Harbor Light, Higher Ground, and Avivo Village. Emergency rental assistance programs available through Saint Paul, Minneapolis, and county governments.</p>
+  <p>HOME Line provides free legal help for renters across all of Minnesota including help with evictions, repairs, and landlord disputes. Call 612-728-5767.</p>
 
   <h3>Free Health Care and Mental Health Crisis Lines</h3>
   <p>Free and sliding scale health clinics across Saint Paul and Minneapolis including Minnesota Community Care (multiple Saint Paul locations), Open Cities Health Center (Frogtown and North End), NorthPoint Health and Wellness, Hennepin Healthcare HCMC, and Community-University Health Care Center (Phillips neighborhood). Free dental care available through Hope Dental and Community Dental Care.</p>
   <p>Mental health crisis resources: Call or text 988 (Suicide and Crisis Lifeline) 24 hours a day. Ramsey County Adult Crisis Line 651-266-7900. Ramsey County Children Crisis Line 651-266-7878. Minnesota Warmline 651-288-0400 (peer support, not a crisis line).</p>
 
   <h3>Free Legal Aid and Immigration Help</h3>
-  <p>Free legal help for low-income residents through Mid-Minnesota Legal Aid, Southern MN Regional Legal Services, the Immigrant Law Center of Minnesota, Immigrant Connection Mosaic, the International Institute of Minnesota, and CLUES (Comunidades Latinas Unidas En Servicio). Free expungement clinics in Ramsey County (4th Thursday monthly) and Hennepin County. Neighborhood Justice Center provides free criminal defense for low-income residents in Ramsey, Dakota, and Washington counties.</p>
+  <p>Free legal help for low-income residents through Mid-Minnesota Legal Aid, Southern MN Regional Legal Services, the Immigrant Law Center of Minnesota, Immigrant Connection Mosaic, the International Institute of Minnesota, and CLUES (Comunidades Latinas Unidas En Servicio). Free expungement clinics in Ramsey County (4th Thursday monthly) and Hennepin County. Neighborhood Justice Center provides criminal defense for low-income residents, free for those who qualify, in Ramsey, Dakota, and Washington counties.</p>
   <p>Immigration resources include Know Your Rights information, legal representation for immigration cases, naturalization help, and the City of Saint Paul immigration resources page at stpaul.gov/immigration-resources. All immigration resources serve clients regardless of immigration status.</p>
 
   <h3>Free Reentry Resources for People Released from Jail or Prison</h3>
@@ -264,26 +281,25 @@
   <p>Suburbs: Bloomington, Richfield, Edina, St. Louis Park, Hopkins, Brooklyn Park, Brooklyn Center, Crystal, New Hope, Robbinsdale, Golden Valley, Plymouth, Wayzata, Minnetonka, Burnsville, Apple Valley, Eagan, Lakeville, Farmington, Rosemount.</p>
 
   <h3>Languages</h3>
-  <p>Neighborhood Helper is available in English, Spanish (Español), Somali (Soomaali), and Hmong (Lus Hmoob). All 191 resources are translated in all four languages. Many listed resources also provide services directly in Spanish, Somali, Hmong, Karen, Amharic, Oromo, Arabic, and other languages - see individual resource listings.</p>
+  <p>Neighborhood Helper is available in English, Spanish (Español), Somali (Soomaali), and Hmong (Lus Hmoob). All 186 resources are translated in all four languages. Many listed resources also provide services directly in Spanish, Somali, Hmong, Karen, Amharic, Oromo, Arabic, and other languages - see individual resource listings.</p>
 
   <h3>About Neighborhood Helper</h3>
-  <p>Built by North Star Human Rights, a certified human rights consulting practice based in Saint Paul, Minnesota. All resources verified May 2026. Free to use. No account. No login. No data collected. No tracking. No ads. WCAG 2.1 AA accessible.</p>
+  <p>Built by North Star Human Rights, a certified human rights consulting practice based in Saint Paul, Minnesota. Listings reviewed December 2026. Free to use. No account. No login. No data collected. No tracking. No ads. WCAG 2.1 AA accessible.</p>
   <p>United Way 2-1-1 is always available 24 hours a day for personalized help finding resources across Minnesota. Call or text 211.</p>
 </section>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 
 /* ============================================================
    TRANSLATIONS
-   All UI strings in 5 languages.
+   All UI strings in 4 languages.
    Resource data (names, phones, addresses) stays in English.
-   Karen strings use romanized approximations pending
-   community-validated Unicode script translations.
    ============================================================ */
 
 var STRINGS = {
   en:{
-    tag:'Free · Private · Saint Paul',
+    call:"Call",b_dental:"I need a dentist",b_buy:"I want to buy a home",elder:"I am a senior or a veteran",elder_sub:"Meals, rides, home repairs, benefits",
+    tag:"Free · Private · Twin Cities",
     privacy:'We collect zero information about you',
     area:'Choose your area',
     h1:'Where do you live?',
@@ -291,8 +307,8 @@ var STRINGS = {
     h2:'What do you need?',
     tilesSub:'Choose the one that fits best.',
     resSub:'Real places. Verified. All free.',
-    resSub2:'Real places. Verified. All free to contact.',
-    noRes:'Call 2-1-1 for help finding resources in your area.',
+    resSub2:"Real places. All free to contact. Hours can change, so call first.",
+    noRes:"Call 2-1-1 for help finding resources in your area.",
     back:'Back',visit:'Visit website',flag:'Flag as outdated',urg:'24 hours / Urgent',
     notFind:'Not finding what you need?',
     call211:'Call 2-1-1 free, 24 hours a day, 7 days a week. They speak many languages and can help with almost anything.',
@@ -309,7 +325,7 @@ var STRINGS = {
     b_shelter:'I need a place to stay tonight',b_shelter_sub:'Emergency shelter',
     b_health_q:'What kind of help do you need?',
     b_crisis:'I am in a mental health crisis right now',
-    b_mental:'Mental health care - not an emergency',b_mental_sub:'Counseling, therapy, support',
+    b_mental:"Mental health care, not an emergency",b_mental_sub:'Counseling, therapy, support',
     b_physical:'Physical health or medical care',b_physical_sub:'Doctor, clinic, pharmacy',
     b_child:'Help for a child or teenager',b_child_sub:'Under 18 years old',
     b_legal_q:'What kind of legal help do you need?',
@@ -327,7 +343,7 @@ var STRINGS = {
     h_midway:'Midway',h_midway_sub:'Hamline, Snelling, Green Line',
     h_down:'Downtown',h_down_sub:'Lowertown, Capitol area',
     h_high:'Highland / West 7th',h_high_sub:'Highland Park, Fort Road, Como',
-    h_any:"I'm not sure",h_any_sub:"That's okay - start here",
+    h_any:"I'm not sure",h_any_sub:"That's okay, start here",
     h_mpls_north:'North Minneapolis',h_mpls_north_sub:'North, Camden, Webber, Hawthorne',
     h_mpls_ne:'Northeast Minneapolis',h_mpls_ne_sub:'NE, Prospect Park, Marcy-Holmes',
     h_mpls_phillips:'Phillips / Midtown',h_mpls_phillips_sub:'Phillips, Powderhorn, Midtown',
@@ -365,13 +381,14 @@ var STRINGS = {
     b_sa_legal:'I want to know my options',b_sa_legal_sub:'Legal advocacy, no pressure to report'
   },
   es:{
-    tag:'Gratis · Privado · Saint Paul',
+    call:"Llamar",b_dental:"Necesito un dentista",b_buy:"Quiero comprar una casa",elder:"Soy una persona mayor o veterano militar",elder_sub:"Comidas, transporte, reparaciones del hogar, beneficios",
+    tag:"Gratis · Privado · Twin Cities",
     privacy:'No recopilamos ningún dato sobre usted',
     area:'Elija su área',h1:'¿Dónde vive?',
     h1p:'Toque su vecindario. Le mostraremos ayuda real cerca de usted.',
-    h2:'¿Qué necesita?',tilesSub:'Elija la que mejor le corresponda.',
+    h2:'¿Qué necesita?',tilesSub:"Elija la opción que mejor le corresponda.",
     resSub:'Lugares reales. Verificados. Todos gratis.',
-    resSub2:'Lugares reales. Verificados. Todos gratis para contactar.',
+    resSub2:"Lugares reales. Puede contactarlos gratis. Los horarios pueden cambiar, así que llame primero.",
     noRes:'Llame al 2-1-1 para encontrar recursos en su área.',
     back:'Atrás',visit:'Visitar sitio web',flag:'Marcar como desactualizado',urg:'24 horas / Urgente',
     notFind:'¿No encuentra lo que necesita?',
@@ -384,12 +401,12 @@ var STRINGS = {
     immig:'Necesito ayuda con inmigración',unsure:'No sé por dónde empezar',
     unsureSub:'Está bien. Aquí están los lugares más útiles.',
     b_house_q:'¿Qué está pasando con su vivienda?',
-    b_evict:'Recibí un aviso de desalojo o estoy atrasado en el alquiler',
+    b_evict:"Recibí un aviso de desalojo o debo renta atrasada",
     b_evict_sub:'Puede que tenga más opciones de las que sabe',
     b_shelter:'Necesito un lugar donde quedarme esta noche',b_shelter_sub:'Refugio de emergencia',
     b_health_q:'¿Qué tipo de ayuda necesita?',
     b_crisis:'Estoy en una crisis de salud mental ahora mismo',
-    b_mental:'Atención de salud mental - no es una emergencia',b_mental_sub:'Consejería, terapia, apoyo',
+    b_mental:"Atención de salud mental, no es una emergencia",b_mental_sub:'Consejería, terapia, apoyo',
     b_physical:'Atención médica o física',b_physical_sub:'Médico, clínica, farmacia',
     b_child:'Ayuda para un niño o adolescente',b_child_sub:'Menor de 18 años',
     b_legal_q:'¿Qué tipo de ayuda legal necesita?',
@@ -398,33 +415,33 @@ var STRINGS = {
     b_other:'Otra cosa',b_immig_q:'¿Qué necesita ahora mismo?',
     b_immig_urg:'Estoy en peligro o necesito ayuda ahora mismo',b_immig_urg_sub:'ICE, detención o emergencia',
     b_immig_legal:'Necesito ayuda legal con mi caso o documentos',b_immig_legal_sub:'Visas, ciudadanía, permisos',
-    h_east:'Lado Este',h_east_sub:"Payne-Phalen, Arcade, Dayton's Bluff",
-    h_west:'Lado Oeste',h_west_sub:'District del Sol, Cesar Chavez St',
+    h_east:"East Side",h_east_sub:"Payne-Phalen, Arcade, Dayton's Bluff",
+    h_west:"West Side",h_west_sub:'District del Sol, Cesar Chavez St',
     h_frog:'Frogtown',h_frog_sub:'Thomas-Dale, University Ave',
     h_rondo:'Rondo',h_rondo_sub:'Summit-University, Selby Ave',
-    h_north:'Norte',h_north_sub:'Rice St, Maryland Ave',
+    h_north:"North End",h_north_sub:'Rice St, Maryland Ave',
     h_midway:'Midway',h_midway_sub:'Hamline, Snelling, Green Line',
     h_down:'Centro',h_down_sub:'Lowertown, área del Capitolio',
     h_high:'Highland / West 7th',h_high_sub:'Highland Park, Fort Road, Como',
-    h_any:'No estoy seguro',h_any_sub:'Está bien - empiece aquí',
+    h_any:"No sé",h_any_sub:"Está bien, empiece aquí",
     h_mpls_north:'Norte de Minneapolis',h_mpls_north_sub:'North, Camden, Webber, Hawthorne',
     h_mpls_ne:'Noreste de Minneapolis',h_mpls_ne_sub:'NE, Prospect Park, Marcy-Holmes',
     h_mpls_phillips:'Phillips / Midtown',h_mpls_phillips_sub:'Phillips, Powderhorn, Midtown',
     h_mpls_cedar:'Cedar-Riverside',h_mpls_cedar_sub:'Cedar-Riverside, Seward, Longfellow',
     h_mpls_south:'Sur de Minneapolis',h_mpls_south_sub:'Southwest, Lyndale, Whittier, Linden Hills',
-    h_mpls_any:'En algún lugar de Minneapolis',h_mpls_any_sub:'No estoy seguro del barrio',
-    h_sub_bloomington:'Bloomington',h_sub_bloomington_sub:'Sur del metro, cerca del Mall of America',
+    h_mpls_any:'En algún lugar de Minneapolis',h_mpls_any_sub:"No sé cuál es el barrio",
+    h_sub_bloomington:'Bloomington',h_sub_bloomington_sub:"Sur del área metropolitana, cerca del Mall of America",
     h_sub_richfield:'Richfield',h_sub_richfield_sub:'Entre Minneapolis y Bloomington',
     h_sub_edina:'Edina',h_sub_edina_sub:'Área de Southdale',
     h_sub_slp:'St. Louis Park',h_sub_slp_sub:'Al oeste de Minneapolis',
-    h_sub_hopkins:'Hopkins',h_sub_hopkins_sub:'Metro oeste',
+    h_sub_hopkins:'Hopkins',h_sub_hopkins_sub:"Oeste del área metropolitana",
     h_sub_bpark:'Brooklyn Park',h_sub_bpark_sub:'Suburbios del noroeste',
     h_sub_bcenter:'Brooklyn Center',h_sub_bcenter_sub:'Suburbios del noroeste',
     h_sub_crystal:'Crystal / New Hope / Robbinsdale',h_sub_crystal_sub:'Suburbios interiores del noroeste',
     h_sub_plymouth:'Plymouth / Wayzata / Orono',h_sub_plymouth_sub:'Suburbios del oeste',
-    h_sub_minnetonka:'Minnetonka / Hopkins área',h_sub_minnetonka_sub:'Suburbios del oeste',
-    h_sub_burnsville:'Burnsville / Apple Valley / Eagan / Lakeville',h_sub_burnsville_sub:'Sur del metro, Condado Dakota',
-    h_sub_dakota:'Otro sur del metro / Condado Dakota',h_sub_dakota_sub:'Farmington, Rosemount, Hastings',
+    h_sub_minnetonka:"Área de Minnetonka / Hopkins",h_sub_minnetonka_sub:'Suburbios del oeste',
+    h_sub_burnsville:'Burnsville / Apple Valley / Eagan / Lakeville',h_sub_burnsville_sub:"Sur del área metropolitana, Condado de Dakota",
+    h_sub_dakota:"Otras zonas del sur / Condado de Dakota",h_sub_dakota_sub:'Farmington, Rosemount, Hastings',
     reentry:'Salí recientemente de la cárcel o prisión',
     ice_release:'Salí recientemente de la detención de ICE',
     b_reentry_q:'¿Qué necesita más ahora mismo?',
@@ -436,7 +453,7 @@ var STRINGS = {
     b_ice_rights:'Necesito saber mis derechos',b_ice_rights_sub:'Lo que ICE puede y no puede hacer',
     b_ice_legal:'Necesito ayuda legal de inmigración',b_ice_legal_sub:'Estatus, órdenes, documentos, familia',
     b_ice_basic:'Necesito comida, vivienda u otras necesidades básicas',b_ice_basic_sub:'Necesidades inmediatas después de la detención',
-    sa:'Experimenté una agresión sexual o violencia',
+    sa:"Sufrí una agresión sexual o violencia",
     b_sa_q:'¿Qué le ayudaría más ahora mismo?',
     b_sa_talk:'Necesito hablar con alguien',b_sa_talk_sub:'Confidencial. No se requiere denuncia policial.',
     b_sa_medical:'Necesito atención médica',b_sa_medical_sub:'Atención y exámenes sin denuncia policial',
@@ -444,13 +461,14 @@ var STRINGS = {
     b_sa_legal:'Quiero saber mis opciones',b_sa_legal_sub:'Asesoría legal, sin presión para denunciar'
   },
   so:{
-    tag:'Bilaash · Qarsoodi · Saint Paul',
-    privacy:'Ma aruurinno wax macluumaad ah oo ku saabsan',
+    call:"Wac",b_dental:"Waxaan u baahan ahay dhakhtarka ilkaha",b_buy:"Waxaan rabaa inaan guri iibsado",elder:"Waxaan ahay waayeel ama askari hore",elder_sub:"Cunto, gaadiid, dayactirka guriga, gargaar",
+    tag:"Bilaash · Qarsoodi · Twin Cities",
+    privacy:"Wax macluumaad ah kaama ururinno",
     area:'Dooro aagaaga',h1:'Xaggee baad ku nooshahay?',
     h1p:'Taabo xaafaddaada. Waxaan ku tusaynaa gargaar dhab ah oo kuu dhow.',
     h2:'Maxaad u baahan tahay?',tilesSub:'Dooro mid ka mid ah.',
     resSub:'Goobaha dhab ah. La xaqiijiyay. Dhammaan bilaash.',
-    resSub2:'Goobaha dhab ah. La xaqiijiyay. Dhammaan bilaash xiriirka.',
+    resSub2:"Goobo dhab ah. La xiriirkoodu waa bilaash. Saacaduhu way isbeddeli karaan, marka hore wac.",
     noRes:'Wac 2-1-1 si aad u hesho kheyraadka aagaaga.',
     back:'Dib u noqo',visit:'Booqo websaydka',flag:'Calaamadee inay duugowday',urg:'24 saacadood / Deg deg ah',
     notFind:'Ma heshay waxa aad raadineyso?',
@@ -458,41 +476,41 @@ var STRINGS = {
     footerMain:'Bilaash abadan. Ma kaydino xog. Waxbarasho kaliya. Kuma aha tallo sharci.',
     footerWrong:'Wax khaldan ama duugowday?',footerLink:'Noo soo sheeg',
     food:'Cunto baan u baahan ahay',housing:'Gargaar guriga baan u baahan ahay',
-    health:'Daryeel caafimaad baan u baahan ahay',money:'Lacag ama biilal baan u baahan ahay gargaar',
-    legal:'Gargaar sharci baan u baahan ahay',kids:'Carruur ama daryeel carruuri baan u baahan ahay',
+    health:'Daryeel caafimaad baan u baahan ahay',money:"Waxaan u baahan ahay gargaar lacag ama biilal",
+    legal:'Gargaar sharci baan u baahan ahay',kids:"Waxaan u baahan ahay gargaar carruur ama xannaano carruureed",
     work:'Shaqo ama tababar baan u baahan ahay',immig:'Gargaar socdaalka baan u baahan ahay',
     unsure:'Garan maayo meesha aan ka bilaabo',
     unsureSub:"Sidaas waa fiican. Kuwaas waa goobaha ugu faa'iidada badan.",
-    b_house_q:'Maxaa ku dhacaya gurigaaga?',
-    b_evict:'Warqad ka saarista ayaan helay ama lacagtii kiradu way dhaaftay',
+    b_house_q:"Maxaa ka taagan gurigaaga?",
+    b_evict:"Waxaan helay ogeysiis guri ka saarid, ama kirada ayaa igu dib dhacday",
     b_evict_sub:'Waxaa laga yaabaa inaad xulasho badan leedahay',
-    b_shelter:'Meel aan ku seexdo habeenkan baan u baahan ahay',b_shelter_sub:'Guri deg deg ah',
-    b_health_q:'Nooca gargaarka aad u baahan tahay?',
-    b_crisis:'Xaalad caafimaad maskax ah ayaan ku jiraa hadda',
-    b_mental:'Daryeel caafimaad maskax - xaaladda degdeg ma ahan',b_mental_sub:'La tashanaan, daawasho, taageero',
+    b_shelter:'Meel aan ku seexdo habeenkan baan u baahan ahay',b_shelter_sub:"Hoy degdeg ah",
+    b_health_q:"Gargaar noocee ah ayaad u baahan tahay?",
+    b_crisis:"Hadda waxaan ku jiraa dhibaato degdeg ah oo caafimaadka maskaxda",
+    b_mental:"Daryeel caafimaadka maskaxda, xaalad degdeg ah ma aha",b_mental_sub:"La-talin, daaweyn, taageero",
     b_physical:'Daryeel dhaktar ama caafimaad jireed',b_physical_sub:'Dhakhtar, rugta caafimaadka, daawada',
-    b_child:'Gargaar caruur ama da-yar',b_child_sub:'Ka yar 18 sano',
-    b_legal_q:'Nooca gargaarka sharciga aad u baahan tahay?',
-    b_house:'Mushkil guriga ama mulkiiluhu',
-    b_immig:'Arrin socdaal',b_immig_sub:'Xaalada, ICE, ama sarid',
+    b_child:"Gargaar ilme ama dhallinyaro",b_child_sub:'Ka yar 18 sano',
+    b_legal_q:"Gargaar sharci oo noocee ah ayaad u baahan tahay?",
+    b_house:"Dhibaato mulkiilaha guriga ama guriga",
+    b_immig:'Arrin socdaal',b_immig_sub:"Sharciga joogitaanka, ICE, ama tarxiil",
     b_other:'Wax kale',b_immig_q:'Maxaad u baahan tahay hadda?',
     b_immig_urg:'Khatarta ayaan ku jiraa ama gargaar baan u baahan ahay hadda',b_immig_urg_sub:'ICE, xabsi, ama xaalad deg deg ah',
     b_immig_legal:'Gargaar sharci ah oo ku saabsan kiiskaygii ama dukumentiyada',b_immig_legal_sub:'Fiisaha, muwaatinnimada, ruqsadaha',
-    h_east:'Bariga',h_east_sub:"Payne-Phalen, Arcade, Dayton's Bluff",
-    h_west:'Galbeedka',h_west_sub:'District del Sol, Cesar Chavez St',
+    h_east:"East Side",h_east_sub:"Payne-Phalen, Arcade, Dayton's Bluff",
+    h_west:"West Side",h_west_sub:'District del Sol, Cesar Chavez St',
     h_frog:'Frogtown',h_frog_sub:'Thomas-Dale, University Ave',
     h_rondo:'Rondo',h_rondo_sub:'Summit-University, Selby Ave',
-    h_north:'Woqooyi',h_north_sub:'Rice St, Maryland Ave',
+    h_north:"North End",h_north_sub:'Rice St, Maryland Ave',
     h_midway:'Midway',h_midway_sub:'Hamline, Snelling, Green Line',
     h_down:'Xarunta Magaalada',h_down_sub:'Lowertown, aagga Capitol',
     h_high:'Highland / West 7th',h_high_sub:'Highland Park, Fort Road, Como',
-    h_any:'Ma garanayso',h_any_sub:'Waa fiican - halkan ku bilow',
+    h_any:"Ma hubo",h_any_sub:"Waa caadi, halkan ka bilow",
     h_mpls_north:'Waqooyiga Minneapolis',h_mpls_north_sub:'North, Camden, Webber, Hawthorne',
     h_mpls_ne:'Waqooyi-Bari Minneapolis',h_mpls_ne_sub:'NE, Prospect Park, Marcy-Holmes',
     h_mpls_phillips:'Phillips / Midtown',h_mpls_phillips_sub:'Phillips, Powderhorn, Midtown',
     h_mpls_cedar:'Cedar-Riverside',h_mpls_cedar_sub:'Cedar-Riverside, Seward, Longfellow',
     h_mpls_south:'Koonfurta Minneapolis',h_mpls_south_sub:'Southwest, Lyndale, Whittier, Linden Hills',
-    h_mpls_any:'Meel ka mid ah Minneapolis',h_mpls_any_sub:'Ma garanayso xaafadda',
+    h_mpls_any:'Meel ka mid ah Minneapolis',h_mpls_any_sub:"Ma hubo xaafadda",
     h_sub_bloomington:'Bloomington',h_sub_bloomington_sub:'Koonfurta metro, agagaarka Mall of America',
     h_sub_richfield:'Richfield',h_sub_richfield_sub:'U dhexeysa Minneapolis iyo Bloomington',
     h_sub_edina:'Edina',h_sub_edina_sub:'Xaafadda Southdale',
@@ -502,30 +520,31 @@ var STRINGS = {
     h_sub_bcenter:'Brooklyn Center',h_sub_bcenter_sub:'Xaafadaha waqooyiga galbeed',
     h_sub_crystal:'Crystal / New Hope / Robbinsdale',h_sub_crystal_sub:'Xaafadaha gudaha waqooyiga galbeed',
     h_sub_plymouth:'Plymouth / Wayzata / Orono',h_sub_plymouth_sub:'Xaafadaha galbeedka',
-    h_sub_minnetonka:'Minnetonka / Hopkins aagga',h_sub_minnetonka_sub:'Xaafadaha galbeedka',
+    h_sub_minnetonka:"Aagga Minnetonka / Hopkins",h_sub_minnetonka_sub:'Xaafadaha galbeedka',
     h_sub_burnsville:'Burnsville / Apple Valley / Eagan / Lakeville',h_sub_burnsville_sub:'Koonfurta metro, Degmada Dakota',
     h_sub_dakota:'Koonfurta metro kale / Degmada Dakota',h_sub_dakota_sub:'Farmington, Rosemount, Hastings aagga',
     reentry:'Si dhawaan ayaan ka soo baxay xabsiga',
     b_reentry_q:'Maxaad u baahan tahay hadda?',
-    b_reentry_house:'Guri baan u baahan ahay',b_reentry_house_sub:'Guri, meel ku noolaanshaha, guri ku meel gaar ah',
-    b_reentry_legal:'Gargaar sharci baan u baahan ahay',b_reentry_legal_sub:'Taariikhda dambiilaha, wakiil',
-    b_reentry_work:'Shaqo ama tababar baan u baahan ahay',b_reentry_work_sub:'Shaqooyinka dadka leh taariikhda dambiilaha',
+    b_reentry_house:'Guri baan u baahan ahay',b_reentry_house_sub:"Guri, hoy, guri ku meel gaar ah",
+    b_reentry_legal:'Gargaar sharci baan u baahan ahay',b_reentry_legal_sub:"Tirtiridda diiwaanka dembiga, qareen",
+    b_reentry_work:'Shaqo ama tababar baan u baahan ahay',b_reentry_work_sub:"Shaqooyin qaata dadka leh diiwaan dembi",
     b_reentry_other:'Gargaar kale baan u baahan ahay',b_reentry_other_sub:'Caafimaadka maskaxda, cunto, faa\'iidooyinka, bogsashada',
     sa:'Waxaa ii dhacay xadgudub galmood ama rabshad',
-    b_sa_q:'Maxaa kugu caawin lahayd hadda?',
-    b_sa_talk:'Qof baan la hadli rabaa',b_sa_talk_sub:'Qarsoodi. Booliska looma sheegi doono.',
-    b_sa_medical:'Daaweyn baan u baahan ahay',b_sa_medical_sub:'Daaweyn iyo baaritaan booliska la\'aanteed',
-    b_sa_shelter:'Meel ammaan ah baan u baahan ahay',b_sa_shelter_sub:'Guri deg deg ah iyo qorshe ammaanka',
+    b_sa_q:"Maxaa hadda kuu caawin lahaa ugu badnaan?",
+    b_sa_talk:"Waxaan rabaa qof aan la hadlo",b_sa_talk_sub:"Qarsoodi. Booliska in loo sheego qasab maaha.",
+    b_sa_medical:'Daaweyn baan u baahan ahay',b_sa_medical_sub:"Daaweyn iyo baaritaan aan warbixin boolis u baahnayn",
+    b_sa_shelter:'Meel ammaan ah baan u baahan ahay',b_sa_shelter_sub:"Hoy degdeg ah iyo qorshe badbaado",
     b_sa_legal:'Xulashooyinkayga baan ogaan rabaa',b_sa_legal_sub:'Gargaar sharci, cadaadin ma jirto'
   },
   hmn:{
-    tag:'Dawb · Ntiag Tug · Saint Paul',
+    call:"Hu",b_dental:"Kuv xav tau kws kho hniav",b_buy:"Kuv xav yuav ib lub tsev",elder:"Kuv yog neeg laus lossis qub tub rog",elder_sub:"Zaub mov, kev thauj mus los, kho tsev, cov txiaj ntsig",
+    tag:"Dawb · Ntiag Tug · Twin Cities",
     privacy:'Peb tsis sau ib qho ntaub ntawv txog koj',
     area:'Xaiv koj cheeb tsam',h1:'Koj nyob qhov twg?',
     h1p:'Kov koj cheeb tsam. Peb yuav qhia koj kev pab tiag nyob ze koj.',
     h2:'Koj xav tau dab tsi?',tilesSub:'Xaiv ib qho uas haum koj tshaj.',
     resSub:'Cov chaw tiag. Tau txheeb xyuas. Dawb tag nrho.',
-    resSub2:'Cov chaw tiag. Tau txheeb xyuas. Hu dawb.',
+    resSub2:"Cov chaw tiag. Hu dawb rau lawv. Sij hawm qhib yuav hloov tau, yog li hu ua ntej.",
     noRes:'Hu rau 2-1-1 kom nrhiav tau kev pab hauv koj cheeb tsam.',
     back:'Rov qab',visit:'Mus saib lub vas sab',flag:'Kos tias qub lawm',urg:'24 teev / Ceev ceev',
     notFind:'Puas nrhiav tsis tau yam koj xav tau?',
@@ -536,14 +555,14 @@ var STRINGS = {
     health:'Kuv xav tau kev kho mob',money:'Kuv xav tau kev pab nqi lees lossis nyiaj',
     legal:'Kuv xav tau kev pab kev cai lij choj',kids:'Kuv xav tau kev pab me nyuam lossis tu me nyuam',
     work:'Kuv xav tau hauj lwm lossis kev kawm txuj ci',immig:'Kuv xav tau kev pab kev tsiv teb tsaws chaw',
-    unsure:'Kuv tsis paub yuav pib qhov twg',unsureSub:'Tsis ua cas. Nov yog cov chaw pab tau tshaj plaws.',
+    unsure:'Kuv tsis paub yuav pib qhov twg',unsureSub:"Tsis ua li cas. Nov yog cov chaw pab tau zoo tshaj.",
     b_house_q:'Dab tsi tshwm sim rau koj lub tsev?',
     b_evict:'Kuv tau txais ntawv ntiab tawm lossis kuv them tsis tau nqi tsev',
     b_evict_sub:'Tej zaum koj muaj ntau txoj kev xaiv dua li koj xav',
     b_shelter:'Kuv xav tau chaw pw hmo no',b_shelter_sub:'Chaw nyob ceev xwm',
     b_health_q:'Koj xav tau kev pab hom twg?',
     b_crisis:'Kuv tab tom muaj teeb meem kev xav tam sim no',
-    b_mental:'Kev pab kev xav - tsis yog ceev xwm',b_mental_sub:'Kev tham, kev kho, kev txhawb nqa',
+    b_mental:"Kev pab kev xav, tsis yog xwm ceev",b_mental_sub:'Kev tham, kev kho, kev txhawb nqa',
     b_physical:'Kev kho mob lossis saib xyuas kev noj qab haus huv',b_physical_sub:'Kws kho mob, chaw kho mob, tshuaj',
     b_child:'Kev pab rau me nyuam lossis tub ntxhais hluas',b_child_sub:'Muaj hnub nyoog qis dua 18 xyoo',
     b_legal_q:'Koj xav tau kev pab kev cai lij choj hom twg?',
@@ -552,21 +571,21 @@ var STRINGS = {
     b_other:'Lwm yam',b_immig_q:'Koj xav tau dab tsi tam sim no?',
     b_immig_urg:'Kuv tab tom muaj kev phom sij lossis xav tau kev pab tam sim no',b_immig_urg_sub:'ICE, raug kaw, lossis xwm txheej ceev',
     b_immig_legal:'Kuv xav tau kev pab kev cai lij choj rau kuv rooj plaub lossis cov ntaub ntawv',b_immig_legal_sub:'Vis-xas, pej xeem, ntawv tso cai',
-    h_east:'Sab Hnub Tuaj',h_east_sub:"Payne-Phalen, Arcade, Dayton's Bluff",
-    h_west:'Sab Hnub Poob',h_west_sub:'District del Sol, Cesar Chavez St',
+    h_east:"East Side",h_east_sub:"Payne-Phalen, Arcade, Dayton's Bluff",
+    h_west:"West Side",h_west_sub:'District del Sol, Cesar Chavez St',
     h_frog:'Frogtown',h_frog_sub:'Thomas-Dale, University Ave',
     h_rondo:'Rondo',h_rondo_sub:'Summit-University, Selby Ave',
-    h_north:'Sab Qaum Teb',h_north_sub:'Rice St, Maryland Ave',
+    h_north:"North End",h_north_sub:'Rice St, Maryland Ave',
     h_midway:'Midway',h_midway_sub:'Hamline, Snelling, Green Line',
-    h_down:'Nroog Nrab',h_down_sub:'Lowertown, cheeb tsam Capitol',
+    h_down:"Plawv Nroog",h_down_sub:'Lowertown, cheeb tsam Capitol',
     h_high:'Highland / West 7th',h_high_sub:'Highland Park, Fort Road, Como',
-    h_any:'Kuv tsis paub',h_any_sub:'Tsis ua cas - pib ntawm no',
+    h_any:'Kuv tsis paub',h_any_sub:"Tsis ua li cas, pib ntawm no",
     h_mpls_north:'Sab Qaum Teb Minneapolis',h_mpls_north_sub:'North, Camden, Webber, Hawthorne',
     h_mpls_ne:'Sab Qaum Teb Hnub Tuaj Minneapolis',h_mpls_ne_sub:'NE, Prospect Park, Marcy-Holmes',
     h_mpls_phillips:'Phillips / Midtown',h_mpls_phillips_sub:'Phillips, Powderhorn, Midtown',
     h_mpls_cedar:'Cedar-Riverside',h_mpls_cedar_sub:'Cedar-Riverside, Seward, Longfellow',
     h_mpls_south:'Sab Qab Teb Minneapolis',h_mpls_south_sub:'Southwest, Lyndale, Whittier, Linden Hills',
-    h_mpls_any:'Qhov twg hauv Minneapolis',h_mpls_any_sub:'Tsis paub thaj tsam',
+    h_mpls_any:"Ib qho hauv Minneapolis",h_mpls_any_sub:"Kuv tsis paub yog zej zog twg",
     h_sub_bloomington:'Bloomington',h_sub_bloomington_sub:'Sab qab teb metro, ze Mall of America',
     h_sub_richfield:'Richfield',h_sub_richfield_sub:'Nruab nrab Minneapolis thiab Bloomington',
     h_sub_edina:'Edina',h_sub_edina_sub:'Cheeb tsam Southdale',
@@ -577,17 +596,17 @@ var STRINGS = {
     h_sub_crystal:'Crystal / New Hope / Robbinsdale',h_sub_crystal_sub:'Cheeb tsam sab qaum teb hnub poob',
     h_sub_plymouth:'Plymouth / Wayzata / Orono',h_sub_plymouth_sub:'Cheeb tsam sab hnub poob',
     h_sub_minnetonka:'Minnetonka / Hopkins cheeb tsam',h_sub_minnetonka_sub:'Cheeb tsam sab hnub poob',
-    h_sub_burnsville:'Burnsville / Apple Valley / Eagan / Lakeville',h_sub_burnsville_sub:'Sab qab teb metro, Lub Nroog Dakota',
-    h_sub_dakota:'Lwm qhov sab qab teb / Lub Nroog Dakota',h_sub_dakota_sub:'Farmington, Rosemount, Hastings cheeb tsam',
+    h_sub_burnsville:'Burnsville / Apple Valley / Eagan / Lakeville',h_sub_burnsville_sub:"Sab qab teb metro, Dakota County",
+    h_sub_dakota:"Lwm qhov sab qab teb / Dakota County",h_sub_dakota_sub:'Farmington, Rosemount, Hastings cheeb tsam',
     reentry:'Kuv nyuam qhuav tawm hauv tsev loj cuj lossis nkuaj',
     b_reentry_q:'Koj xav tau dab tsi tam sim no?',
     b_reentry_house:'Kuv xav tau chaw nyob',b_reentry_house_sub:'Tsev nyob, chaw pw, tsev pab rov qab',
     b_reentry_legal:'Kuv xav tau kev pab kev cai lij choj',b_reentry_legal_sub:'Rho npe tawm hauv ntaub ntawv, sawv cev',
     b_reentry_work:'Kuv xav tau hauj lwm lossis kev kawm txuj ci',b_reentry_work_sub:'Hauj lwm uas txais neeg muaj keeb kwm raug txim',
     b_reentry_other:'Kuv xav tau lwm yam kev pab',b_reentry_other_sub:'Kev pab kev xav, zaub mov, txiaj ntsig, kev rov zoo',
-    sa:'Kuv raug kev tsim txom poj niam txiv neej lossis kev ntaus',
+    sa:"Kuv raug yuam deev lossis raug kev ua phem",
     b_sa_q:'Dab tsi pab tau koj tshaj tam sim no?',
-    b_sa_talk:'Kuv xav tau ib tus neeg tham',b_sa_talk_sub:'Nkag siab. Tsis tas qhia tub ceev xwm.',
+    b_sa_talk:"Kuv xav nrog ib tug neeg tham",b_sa_talk_sub:"Ceev ntiag tug. Tsis tas qhia tub ceev xwm.",
     b_sa_medical:'Kuv xav tau kev kho mob',b_sa_medical_sub:'Kev kho mob tsis tas qhia tub ceev xwm',
     b_sa_shelter:'Kuv xav tau chaw nyob nyab xeeb',b_sa_shelter_sub:'Chaw nyob ceev xwm thiab kev npaj kev nyab xeeb',
     b_sa_legal:'Kuv xav paub kuv cov kev xaiv',b_sa_legal_sub:'Kev pab lij choj, tsis muaj kev yuam'
@@ -595,6 +614,12 @@ var STRINGS = {
 }
 var curLang = 'en';
 var S = STRINGS.en;
+
+function pickLang(code) {
+  setLang(code);
+  document.getElementById('langs').hidden = false;
+  showScr('map', S.h1);
+}
 
 function setLang(code) {
   if (!STRINGS[code]) { return; }
@@ -604,6 +629,7 @@ function setLang(code) {
     b.classList.remove('on');
     b.removeAttribute('aria-pressed');
   });
+  document.querySelectorAll('.lb:not(.soon)').forEach(function(b) { b.setAttribute('aria-pressed', 'false'); });
   var active = document.querySelector('.lb[data-lang="' + code + '"]');
   if (active) { active.classList.add('on'); active.setAttribute('aria-pressed', 'true'); }
   document.querySelectorAll('[data-i18n]').forEach(function(node) {
@@ -613,7 +639,7 @@ function setLang(code) {
   renderHoods();
   var ts = document.getElementById('scr-tiles');
   if (ts && ts.classList.contains('on') && curHood) {
-    renderTiles(S['h_' + curHood] || curHood);
+    renderTiles(hoodLabel(curHood));
   }
   var bs = document.getElementById('scr-branch');
   if (bs && bs.classList.contains('on') && curTile && curTile.branch) {
@@ -645,34 +671,36 @@ var R = Object.assign({}, SP_R, MPLS_R, SUBURB_R);
 
 var TILES = [
   {id:'food',icon:'&#127869;',labelKey:'food',branch:null,
-   res:{def:['mrf','fotv','nbhh_mont','nbhf','salv_east','ftft','hallie','keystone','shobi','opp','nbhh','salv_cit','nbhh_high','shh_care','mfhl','northpoint_food','esns_food','puc_waite','ces_food','joyce_food','salv_north','salv_ne','salv_elake','hcmc_food','somali_food','loaves_fish_mpls','sharing_caring','snap_ramsey','henn_snap','r211']}},
+   res:{def:['nca','ms_pantry','focus','sanneh','veap','step','ica_food','ceap','near_food','prism','hopebridge','capi','iocp','c360_bville','c360_rosemount','mission_outpost','isuroon','simpson_food','good_hood_food','puc_north','puc_oak','puc_coyle','harbor_light','mrf','fotv','nbhh_mont','nbhf','salv_east','ftft','hallie','keystone','shobi','opp','nbhh','salv_cit','nbhh_high','shh_care','mfhl','northpoint_food','esns_food','puc_waite','ces_food','joyce_food','salv_north','salv_ne','salv_elake','hcmc_food','somali_food','loaves_fish_mpls','sharing_caring','snap_ramsey','henn_snap','r211']}},
   {id:'housing',icon:'&#127968;',labelKey:'housing',
    branch:{qKey:'b_house_q',opts:[
      {labelKey:'b_evict',subKey:'b_evict_sub',key:'evict'},
-     {labelKey:'b_shelter',subKey:'b_shelter_sub',key:'shelter'}
+     {labelKey:'b_shelter',subKey:'b_shelter_sub',key:'shelter'},
+     {labelKey:'b_buy',subKey:null,key:'buy'}
    ]},
-   res:{evict:['hml','mpls_hml','era','mpls_era','mla','rondo_clt','wsco'],shelter:['cc_shlt','rshlt','henn_shelter','adult_shelter_connect','higher_ground','avivo_village','psp','sharing_caring','agate_housing','ugm','listening','st_matt','r211','hml']}},
+   res:{evict:['hml','era','mpls_era','mla','wsco','fna','aurora','macv','veap','step','prism','iocp','resource_west','bloomington_hra','c360_bville','dakota_hs','legal_dakota','henn_school_housing','agate_housing','r211'],buy:['rondo_clt','model_cities','nwhp','sp_dap','r211'],shelter:['dakota_hs','simpson_housing','harbor_light','macv','mpls_va_crrc','avenues_youth','safezone','bridge_youth','cc_shlt','rshlt','henn_shelter','adult_shelter_connect','higher_ground','avivo_village','psp','sharing_caring','agate_housing','ugm','listening','st_matt','r211','hml']}},
   {id:'health',icon:'&#10084;&#65039;',labelKey:'health',
    branch:{qKey:'b_health_q',opts:[
      {labelKey:'b_crisis',subKey:null,key:'crisis'},
      {labelKey:'b_mental',subKey:'b_mental_sub',key:'mental'},
      {labelKey:'b_physical',subKey:'b_physical_sub',key:'physical'},
+     {labelKey:'b_dental',subKey:null,key:'dental'},
      {labelKey:'b_child',subKey:'b_child_sub',key:'child'}
    ]},
-   res:{crisis:['r988','rcra','rcrk','henn_mh','cornerstone','wom_adv','mpls_day1'],mental:['wilder','wlk','mpls_wlk','rcra','henn_mh','clues','mnc','avivo','people_inc'],physical:['mnc','mncw','mncf','mncn','united_fam','hcmc','cuhcc','northpoint','mpls_stmary'],child:['rcrk','f2f','mnc','wilder','hcmc','cuhcc']}},
+   res:{crisis:['r988','rcra','rcrk','henn_mh','day1','wom_adv'],mental:['sppl_mh','henn_front_door','wilder','wlk','rcra','henn_mh','clues','mnc','avivo','people_inc'],dental:['hope_dental','comm_dental','mcc_dental_e','mcc_dental_w','comm_dental_mpls','ochc_frog','northpoint','cuhcc','sharing_caring','hcmc','united_fam','r211'],physical:['ochc_frog','ochc_north','mnc','mncw','mncf','mncn','united_fam','hcmc','cuhcc','northpoint','smhc'],child:['rcrk','f2f','mnc','wilder','hcmc','cuhcc']}},
   {id:'money',icon:'&#128181;',labelKey:'money',branch:null,
-   res:{def:['cap','cap_hc','era','mpls_era','snap_ramsey','henn_snap','wicprog','mpls_wic','prep_prosper','aarp_tax','mpls_stable_homes','clues','clues_w','r211']}},
+   res:{def:['joseph_coat','veap','step','prism','iocp','resource_west','edina_rc','ceap','dakota_hs','cap_dakota','henn_front_door','henn_south_hsc','henn_nw_hsc','henn_ridgedale','cap','cap_hc','era','mpls_era','snap_ramsey','henn_snap','wicprog','mpls_wic','prep_prosper','aarp_tax','mpls_stable_homes','clues','clues_w','r211']}},
   {id:'legal',icon:'&#9878;&#65039;',labelKey:'legal',
    branch:{qKey:'b_legal_q',opts:[
      {labelKey:'b_house',subKey:null,key:'house'},
      {labelKey:'b_immig',subKey:'b_immig_sub',key:'immig'},
      {labelKey:'b_other',subKey:null,key:'other'}
    ]},
-   res:{house:['hml','mla','era','wsco'],immig:['spimm','ilcm','icm','iimn'],other:['mla','njc','r211']}},
+   res:{house:['legal_dakota','hml','mla','era','wsco'],immig:['spimm','ilcm','icm','iimn'],other:['legal_dakota','mla','njc','macv','r211']}},
   {id:'kids',icon:'&#128103;',labelKey:'kids',branch:null,
-   res:{def:['rcc','wicprog','mpls_wic','nbhf','f2f','hallie_ctr','safezone','bridge_youth','youthlink','avenues_youth','families_moving_fwd','psp','r211']}},
+   res:{def:['jeremiah','sanneh','oasis_youth','brooklynk','puc_oak','puc_pillsbury','puc_north','centro','rcc','wicprog','mpls_wic','nbhf','f2f','hallie_ctr','safezone','bridge_youth','youthlink','avenues_youth','families_moving_fwd','psp','r211']}},
   {id:'work',icon:'&#128188;',labelKey:'work',branch:null,
-   res:{def:['mrj','careerforce','careerforce_mn','mpls_careerforce','emerge_mn','tc_rise','better_futures','goodwill_reentry','iimn','clues','clues_w','ujamaa','avivo','opp','r211']}},
+   res:{def:['brooklynk','iocp','resource_west','capi','sanneh','puc_oak','mrj','careerforce','careerforce_mn','mpls_careerforce','emerge_mn','tc_rise','better_futures','goodwill_reentry','iimn','clues','clues_w','ujamaa','avivo','opp','r211']}},
   {id:'immig',icon:'&#127758;',labelKey:'immig',
    branch:{qKey:'b_immig_q',opts:[
      {labelKey:'b_immig_urg',subKey:'b_immig_urg_sub',key:'urg'},
@@ -700,13 +728,15 @@ var TILES = [
      {labelKey:'b_reentry_other',subKey:'b_reentry_other_sub',key:'other'}
    ]},
    res:{
-     house:['rs_eden','voa_reentry','portland_house','rhsp','ujamaa','rshlt','cc_shlt','agate_housing','lss_reentry','r211'],
+     house:['rs_eden','cmnrp','degrees180','voa_reentry','portland_house','rhsp','ujamaa','rshlt','cc_shlt','agate_housing','lss_reentry','r211'],
      legal:['mh_reentry','smrls_exp','ramsey_exp','henn_exp','helpseal','njc','mla'],
      work:['emerge_mn','tc_rise','better_futures','all_square','goodwill_reentry','careerforce_mn','careerforce','mpls_careerforce','ujamaa','r211'],
-     other:['amicus','kingsmen','tone_up','mn_doc','wilder','wlk','mn_recovery','juel_fair','mn_warmline','mfhl','r211']
+     other:['amicus','cmnrp','degrees180','kingsmen','tone_up','mn_doc','wilder','wlk','mn_recovery','juel_fair','mn_warmline','mfhl','r211']
    }},
+  {id:'elder',icon:'&#127894;&#65039;',labelKey:'elder',subKey:'elder_sub',branch:null,
+   res:{def:['ese','ne_seniors','hallie_ctr','meals_rc','help_door','scs_home','scs_outreach','ceap','macv','va_reg','mpls_va_crrc','r211']}},
   {id:'unsure',icon:'&#128172;',labelKey:'unsure',subKey:'unsureSub',branch:null,
-   res:{def:['r211','mrf','hallie','keystone','northpoint','northpoint_food','puc_coyle','sharing_caring','peace_house','listening','hml','mpls_hml','r988','mnc','hcmc','wilder','opp','nbhf','agate_housing']}}
+   res:{def:['r211','edina_rc','bloomington_hra','veap','step','prism','iocp','ceap','c360_bville','dakota_hs','henn_front_door','mrf','hallie','keystone','northpoint','northpoint_food','puc_coyle','sharing_caring','peace_house','listening','hml','r988','mnc','hcmc','wilder','opp','nbhf','agate_housing']}}
 ];
 
 /* ============================================================
@@ -742,20 +772,39 @@ function showScr(id, msg) {
     h.setAttribute('tabindex', '-1');
     setTimeout(function() { h.focus(); }, 50);
   }
-  document.title = msg ? msg + '  -  Neighborhood Helper' : 'Neighborhood Helper  -  Saint Paul';
+  document.title = msg ? msg + ' | Neighborhood Helper' : 'Neighborhood Helper';
 }
 
 function el(tag) { return document.createElement(tag); }
 function txt(node, str) { node.textContent = str; return node; }
 function attr(node, k, v) { node.setAttribute(k, v); return node; }
 
+function hoodLabel(id) {
+  for (var i = 0; i < HOODS.length; i++) {
+    if (HOODS[i].id === id) { return S[HOODS[i].nameKey] || id; }
+  }
+  return id;
+}
+
+// Local places first, then countywide and statewide ones. Crisis lists keep their set order.
 function filterRes(keys) {
   if (!curHood || curHood === 'any') { return keys; }
-  return keys.filter(function(k) {
+  // Dental care is scarce, so show every clinic with the closest first.
+  if (curBranchOpt === 'dental') {
+    var close = keys.filter(function(k) { return R[k].d.indexOf(curHood) !== -1; });
+    return close.concat(keys.filter(function(k) { return close.indexOf(k) === -1; }));
+  }
+  var hit = keys.filter(function(k) {
     var r = R[k];
     if (!r) { return false; }
+    if (curHood === 'mpls_any') {
+      return r.d.some(function(x) { return x === 'all' || x.indexOf('mpls_') === 0; });
+    }
     return r.d.indexOf('all') !== -1 || r.d.indexOf(curHood) !== -1;
   });
+  if (/^(crisis|shelter|urg|talk|medical)$/.test(curBranchOpt || '')) { return hit; }
+  var near = hit.filter(function(k) { return R[k].d.length < 6 && R[k].d[0] !== 'all'; });
+  return near.concat(hit.filter(function(k) { return near.indexOf(k) === -1; }));
 }
 
 /* ============================================================
@@ -798,7 +847,7 @@ function renderHoods() {
         curHood = hood.id;
         var hoodName = S[hood.nameKey] || hood.nameKey;
         renderTiles(hoodName);
-        showScr('tiles', 'Help for ' + hoodName);
+        showScr('tiles', S.h2 + ' ' + hoodName);
       };
     })(h));
     grid.appendChild(btn);
@@ -809,7 +858,7 @@ function renderHoods() {
    RENDER: TILES
    ============================================================ */
 function renderTiles(hoodName) {
-  txt(document.getElementById('tiles-place'), hoodName + '  -  choose the one that fits best.');
+  txt(document.getElementById('tiles-place'), hoodName + '. ' + S.tilesSub);
 
   var grid = document.getElementById('tile-grid');
   grid.innerHTML = '';
@@ -818,7 +867,6 @@ function renderTiles(hoodName) {
     var btn = el('button');
     btn.className = 'tb' + (tile.id === 'unsure' ? ' full' : tile.full ? ' full-white' : '');
     btn.type = 'button';
-    attr(btn, 'aria-label', tile.label + (tile.subKey ? ', ' + (S[tile.subKey] || tile.subKey) : ''));
 
     if (tile.id === 'unsure') {
       var ico = el('span');
@@ -856,13 +904,13 @@ function renderTiles(hoodName) {
         curBranchOpt = null;
         curBranchOptKey = null;
         renderBranch(tile);
-        showScr('branch', tile.branch.q);
+        showScr('branch', S[tile.branch.qKey]);
       } else {
         curBranchOpt = 'def';
         curBranchOptKey = tile.labelKey;
         var keys = filterRes(tile.res.def);
-        renderResults(keys, tile.label);
-        showScr('results', 'Results for ' + tile.label);
+        renderResults(keys, S[tile.labelKey]);
+        showScr('results', S[tile.labelKey]);
       }
     });
 
@@ -870,7 +918,7 @@ function renderTiles(hoodName) {
   });
 
   document.getElementById('btn-back-tiles').onclick = function() {
-    showScr('map', 'Choose your area');
+    showScr('map', S.h1);
   };
 }
 
@@ -905,13 +953,13 @@ function renderBranch(tile) {
         curBranchOptKey = o.labelKey;
         var keys = filterRes(tile.res[o.key] || tile.res.def || []);
         renderResults(keys, lbl);
-        showScr('results', 'Results for ' + lbl);
+        showScr('results', lbl);
       };
     })(opt, label));
     opts.appendChild(btn);
   });
   document.getElementById('btn-back-branch').onclick = function() {
-    showScr('tiles', 'Choose what you need');
+    renderTiles(hoodLabel(curHood)); showScr('tiles', S.h2);
   };
 }
 
@@ -925,9 +973,10 @@ function renderResults(keys, title) {
     curBranchOpt = null;
     curBranchOptKey = null;
     if (curTile && curTile.branch) {
-      showScr('branch', curTile.branch.q);
+      renderBranch(curTile);
+      showScr('branch', S[curTile.branch.qKey]);
     } else {
-      showScr('tiles', 'Choose what you need');
+      renderTiles(hoodLabel(curHood)); showScr('tiles', S.h2);
     }
   };
 
@@ -981,7 +1030,7 @@ function renderResults(keys, title) {
       alink.href = 'tel:' + r.phone.replace(/[^0-9+]/g, '');
       alink.className = 'rphone';
       txt(alink, r.phone);
-      attr(alink, 'aria-label', 'Call ' + r.phone);
+      attr(alink, 'aria-label', S.call + ' ' + r.phone);
       prow.appendChild(pico);
       prow.appendChild(alink);
       card.appendChild(prow);
@@ -1018,11 +1067,11 @@ function renderResults(keys, title) {
     if (r.langs && r.langs.length > 1) {
       var lt = el('div');
       lt.className = 'ltags';
-      attr(lt, 'aria-label', 'Languages: ' + r.langs.join(', '));
+      
       r.langs.forEach(function(lang) {
         var s = el('span');
         s.className = 'ltag';
-        txt(s, lang);
+        txt(s, {Spanish:'Español',Somali:'Soomaali',Hmong:'Hmoob',Russian:'Русский'}[lang] || lang);
         lt.appendChild(s);
       });
       card.appendChild(lt);
@@ -1034,7 +1083,7 @@ function renderResults(keys, title) {
       lnk.className = 'rlink';
       lnk.rel = 'noopener noreferrer';
       lnk.target = '_blank';
-      attr(lnk, 'aria-label', 'Visit ' + r.name + ' website (opens in new tab)');
+      attr(lnk, 'aria-label', S.visit + ', ' + r.name);
       txt(lnk, (S.visit || 'Visit website') + ' \u2197');
       card.appendChild(lnk);
     }
@@ -1042,10 +1091,10 @@ function renderResults(keys, title) {
     var flg = el('button');
     flg.className = 'flagbtn';
     flg.type = 'button';
-    attr(flg, 'aria-label', 'Flag ' + r.name + ' as outdated  -  opens email');
+    attr(flg, 'aria-label', S.flag + ', ' + r.name);
     txt(flg, S.flag || 'Flag as outdated');
     flg.addEventListener('click', function() {
-      window.location.href = 'mailto:northstarhumanrights@protonmail.com?subject=Neighborhood Helper  -  Flag: ' + encodeURIComponent(r.name);
+      window.location.href = 'mailto:northstarhumanrights@protonmail.com?subject=' + encodeURIComponent('Neighborhood Helper flag: ' + r.name);
     });
     card.appendChild(flg);
 
@@ -1054,8 +1103,11 @@ function renderResults(keys, title) {
 }
 
 /* ============================================================
-   INIT
+   INIT: language screen is always first. The choice is not stored.
    ============================================================ */
+document.querySelectorAll('[data-pick]').forEach(function(b) {
+  b.addEventListener('click', function() { pickLang(b.getAttribute('data-pick')); });
+});
 renderHoods();
 
 </script>
