@@ -319,3 +319,14 @@ main{
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important;}
 }
+
+/* listing pages */
+.all-links{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;justify-content:center;margin-bottom:.8rem;}
+.all-links a{font-size:var(--s);padding:.35rem 0;}
+a.logo{text-decoration:none;}
+a.lb{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;}
+.pg h2{font-size:var(--l);color:var(--navy);margin:2rem 0 1rem;line-height:1.25;}
+.pg .rname{margin-top:0;}
+.topics{list-style:none;display:grid;gap:.85rem;}
+.topics a{display:block;text-decoration:none;font-weight:800;font-size:var(--m);color:var(--navy);}
+.go{display:inline-block;background:#fde68a;color:var(--navy);font-weight:800;padding:.8rem 1.2rem;border-radius:var(--r);text-decoration:none;}

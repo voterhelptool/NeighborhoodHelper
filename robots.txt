@@ -1,3 +1,4 @@
+# Everyone is welcome to read and list this site.
 User-agent: *
 Allow: /
 

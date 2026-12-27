@@ -187,3 +187,6 @@ Resources verified through direct research in April-May 2026. Special thanks to 
 **Suburbs:** VEAP · STEP · CEAP · IOCP · PRISM · ICA Food Shelf · ResourceWest · 360 Communities · Isuroon · Mission Outpost · Oasis for Youth · Senior Community Services
 
 **Statewide:** MN Department of Corrections Reentry Services · CareerForce · Central MN Reentry Project · Lutheran Social Service · EMERGE Minnesota · Minnesota Recovery Connection · Second Harvest Heartland · MACV
+
+## Listing pages
+The pages in /en, /es, /so and /hmn are made from the data files by `node build-pages.js`. Run it again after any change to the data, or those pages go stale.

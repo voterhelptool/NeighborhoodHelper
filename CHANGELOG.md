@@ -14,7 +14,13 @@
 
 Files: index.html, style.css, translations.js, data-stpaul.js, data-minneapolis.js, data-suburbs.js, sitemap.xml, README.md
 
-### Not confirmed on 2026-12-27 (left as they were)
-Website would not open or could not be read: Simpson Food Pantry, Simpson Shelter, CES Food Shelf, The Bridge for Youth, YouthLink, Sharing and Caring Hands, Peace House, Better Futures, All Square, Kingsmen Project, TONE UP, Hennepin Healthcare (HCMC), HCMC Food Shelf, Minnesota Recovery Connection, Central MN Reentry Project, Community Dental Care, People's Center Dental, CAPI, Edina Resource Center, BrooklynK, Isuroon, Ujamaa Place, Riverland Community Health (website only), Minneapolis VA center.
-No website listed: St. Matthew's dinners, Joyce Uptown Food Shelf, Somali Community Food Shelf.
-Site opened but the listed phone was not on the page read: MACV, Loaves and Fishes, Sanneh Foundation, 180 Degrees, Avenues for Youth (page also shows a different address), CAP Hennepin, Wilder mental health, Feeding Frogtown, Neighborhood House, Hallie Q. Brown food shelf, Prepare + Prosper, Model Cities, Minnesota Community Care branch clinics, HopeBridge.
+## 2026-12-27, second update
+- Checked the listings that were not confirmed earlier, against each organization's own site, the State of Minnesota directory, 211 and the City of Minneapolis.
+- Removed 2 listings the organizations no longer show: the Neighborhood House Sibley Manor food shelf and the MN Community Care West Side dental office. Count is now 184.
+- Replaced the closed or untraceable Somali food shelf with Isuroon's halal food shelf on East Lake Street.
+- Added 48 plain listing pages, one set per language, for search engines and for people. Removed hidden search text, which Google lists as spam.
+- New robots.txt, sitemap.xml, 404 page and IndexNow key file.
+- Hmong and Somali crisis and privacy wording compared with published government translations. No native speaker has reviewed it. Both now carry a short note that a computer translated them.
+
+### Still not confirmed
+Kingsmen Project (no phone found), BrookLynk phone, Hennepin Healthcare main phone, Simpson shelter street address, All Square reopening date, Better Futures phone (two numbers are published), People's Center dental street address.
