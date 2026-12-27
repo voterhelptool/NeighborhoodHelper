@@ -22,5 +22,10 @@ Files: index.html, style.css, translations.js, data-stpaul.js, data-minneapolis.
 - New robots.txt, sitemap.xml, 404 page and IndexNow key file.
 - Hmong and Somali crisis and privacy wording compared with published government translations. No native speaker has reviewed it. Both now carry a short note that a computer translated them.
 
-### Still not confirmed
-Kingsmen Project (no phone found), BrookLynk phone, Hennepin Healthcare main phone, Simpson shelter street address, All Square reopening date, Better Futures phone (two numbers are published), People's Center dental street address.
+## 2026-12-27, third update
+- Simpson shelter now shows the shelter address, not the office. BrookLynk, Better Futures and People's Center dental details corrected.
+- Hennepin Healthcare and Peace House phones confirmed with the State of Minnesota directory.
+- Hmong wording for sexual assault now matches the Minnesota Department of Public Safety and LawHelpMN. Somali wording errors fixed.
+
+### Still open
+Kingsmen Project publishes no phone number that could be found. All Square has not announced a restaurant reopening date.
